@@ -1,0 +1,10 @@
+[Unit]
+Description=YogaLite store helper
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/yogalite-store
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

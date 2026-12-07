@@ -1,5 +1,0 @@
-[Desktop Entry]
-Name=YogaLite
-Comment=YogaLite tile shell
-Exec=/usr/local/bin/yogalite-session
-Type=Application
